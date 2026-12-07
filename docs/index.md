@@ -6,6 +6,7 @@ layout: page
 <small> Image from <i>Thinkstock</i>.</small>
 
 
+
 ## About
 
 This webpage contains material that is taught at the **Consolidation of R programming skills** course at the *Friedrich-Alexander-Universität Erlangen- Nürnberg (FAU)*. The course is tied together with the international Paleobiology program at the FAU. 
